@@ -1,0 +1,102 @@
+// Ask user for product name
+const searchInput = prompt("Enter the product name you want to add to cart:");
+
+// Get all search result products
+const products = document.querySelectorAll('[data-component-type="s-search-result"]');
+
+// Create reusable modal
+let modal = document.createElement("div");
+modal.style.position = "fixed";
+modal.style.top = "0";
+modal.style.left = "0";
+modal.style.width = "100%";
+modal.style.height = "100%";
+modal.style.backgroundColor = "rgba(0,0,0,0.5)";
+modal.style.display = "none";
+modal.style.justifyContent = "center";
+modal.style.alignItems = "center";
+modal.style.zIndex = "9999";
+document.body.appendChild(modal);
+
+let modalContent = document.createElement("div");
+modalContent.style.background = "#fff";
+modalContent.style.padding = "20px";
+modalContent.style.borderRadius = "10px";
+modalContent.style.textAlign = "center";
+modalContent.style.maxWidth = "350px";
+modalContent.style.fontFamily = "sans-serif";
+modal.appendChild(modalContent);
+
+function showModal(title, price, imgSrc, onConfirm, onCancel) {
+    modalContent.innerHTML = `
+        <h3>Confirm Add to Cart</h3>
+        <p><b>Title:</b> ${title}</p>
+        <p><b>Price:</b> ${price}</p>
+        ${imgSrc ? `<img src="${imgSrc}" style="max-width:200px; display:block; margin:10px auto;" />` : ""}
+        <button id="yesBtn">✅ Yes, Add</button>
+        <button id="noBtn" style="margin-left:10px;">❌ No</button>
+    `;
+
+    modal.style.display = "flex";
+
+    document.getElementById("yesBtn").onclick = () => {
+        modal.style.display = "none";
+        onConfirm();
+    };
+    document.getElementById("noBtn").onclick = () => {
+        modal.style.display = "none";
+        onCancel();
+    };
+}
+
+function processProducts(index = 0) {
+    if (index >= products.length) {
+        console.log("No matching product was added to the cart.");
+        return;
+    }
+
+    const product = products[index];
+    const title = product.querySelector('h2 span')?.innerText.trim() || "";
+
+    if (title.toLowerCase().includes(searchInput.toLowerCase())) {
+        const priceWhole = product.querySelector('.a-price-whole')?.innerText.trim() || "";
+        const priceFraction = product.querySelector('.a-price-fraction')?.innerText.trim() || "";
+        const price = priceWhole ? priceWhole + (priceFraction ? '.' + priceFraction : '') : "Price not found";
+
+        // ✅ Extract proper product image
+        const imgEl = product.querySelector('[data-component-type="s-product-image"] img.s-image');
+        let imgSrc = "";
+        if (imgEl) {
+            let srcset = imgEl.getAttribute('srcset');
+            if (srcset) {
+                let urls = srcset.split(",").map(s => s.trim().split(" ")[0]);
+                urls = urls.filter(u => !u.includes("grey-pixel") && !u.endsWith(".svg"));
+                if (urls.length > 0) imgSrc = urls[urls.length - 1];
+            }
+            if (!imgSrc) imgSrc = imgEl.getAttribute("src") || "";
+        }
+
+        showModal(
+            title,
+            price,
+            imgSrc,
+            () => { // ✅ YES → add to cart
+                const addToCartForm = product.querySelector('form[action*="/cart/add-to-cart"]');
+                if (addToCartForm) {
+                    addToCartForm.submit();
+                    console.log(`✅ Product "${title}" added to cart!`);
+                } else {
+                    console.log(`❌ No Add to Cart form found for "${title}".`);
+                }
+            },
+            () => { // ❌ NO → show next
+                processProducts(index + 1);
+            }
+        );
+    } else {
+        processProducts(index + 1); // skip and continue
+    }
+}
+
+// start processing
+processProducts();

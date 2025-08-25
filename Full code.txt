@@ -1,0 +1,504 @@
+This is Amazon search results page console. It will log the first product's full HTML
+code: 
+const firstProduct = document.querySelector('[data-component-type="s-search-result"]');
+console.log(firstProduct.outerHTML);
+
+
+output: 
+
+<div role="listitem" data-asin="B09PL5W2Q5" data-index="3" data-uuid="f48700d3-ae40-4a76-84bc-dca55b20a7bd" id="f48700d3-ae40-4a76-84bc-dca55b20a7bd" data-component-type="s-search-result" class="sg-col-304-of-4 sg-col-4-of-24 sg-col-4-of-12 s-result-item s-asin sg-col-4-of-16 AdHolder sg-col s-widget-spacing-small sg-col-4-of-8 sg-col-4-of-20" data-component-id="17" data-cel-widget="search_result_2"><div class="sg-col-inner"><div cel_widget_id="MAIN-SEARCH_RESULTS-3" class="s-widget-container s-spacing-small s-widget-container-height-small celwidget slot=MAIN template=SEARCH_RESULTS widgetId=search-results_1" data-csa-c-pos="1" data-csa-c-item-id="amzn1.asin.1.B09PL5W2Q5" data-csa-op-log-render="" data-csa-c-type="item" data-csa-c-id="zd04cp-rr0pzx-yp22b6-v440fj" data-cel-widget="MAIN-SEARCH_RESULTS-3">
+
+
+<div data-component-type="s-impression-logger" data-component-props="{&quot;percentageShownToFire&quot;:&quot;50&quot;,&quot;batchable&quot;:true,&quot;requiredElementSelector&quot;:&quot;.s-image:visible&quot;,&quot;url&quot;:&quot;https://unagi-eu.amazon.com/1/events/com.amazon.eel.SponsoredProductsEventTracking.prod.ZAZ?qualifier=1756056067&amp;id=2258108602937934&amp;widgetName=sp_atf&amp;adId=300559260131632&amp;eventType=1&amp;adIndex=0&quot;}" class="rush-component s-expand-height" data-component-id="81">
+    
+
+
+<div data-component-type="s-impression-counter" data-component-props="{&quot;presenceCounterName&quot;:&quot;sp_delivered&quot;,&quot;testElementSelector&quot;:&quot;.s-image&quot;,&quot;hiddenCounterName&quot;:&quot;sp_hidden&quot;}" class="rush-component s-featured-result-item s-expand-height" data-component-id="2">
+    <span class="a-declarative" data-version-id="v365hjp1me5oim22zpg0wdt6yob" data-render-id="r2tigg1ya3j48224yykx8wfskwy" data-action="puis-card-container-declarative" data-csa-c-func-deps="aui-da-puis-card-container-declarative" data-csa-c-item-id="amzn1.asin.B09PL5W2Q5:amzn1.deal.42e4fbd0:amzn1.promotion.A1RX1TMWGFN0HX" data-csa-c-posx="1" data-csa-c-type="item" data-csa-c-owner="puis" data-csa-c-id="29lpa8-uyysoq-eo3mhc-gcek3i"><div class="puis-card-container s-card-container s-overflow-hidden aok-relative puis-expand-height puis-include-content-margin puis puis-v365hjp1me5oim22zpg0wdt6yob s-latency-cf-section puis-card-border" data-cy="asin-faceout-container"><div class="a-section a-spacing-base"><div class="s-product-image-container aok-relative s-text-center s-image-overlay-grey puis-image-overlay-grey s-padding-left-small s-padding-right-small puis-spacing-small s-height-equalized puis puis-v365hjp1me5oim22zpg0wdt6yob" data-cy="image-container" style="padding-top: 0px !important;"><span data-component-type="s-product-image" class="rush-component" data-version-id="v365hjp1me5oim22zpg0wdt6yob" data-render-id="r2tigg1ya3j48224yykx8wfskwy"><a aria-hidden="true" class="a-link-normal s-no-outline" tabindex="-1" href="/sspa/click?ie=UTF8&amp;spc=MToyMjU4MTA4NjAyOTM3OTM0OjE3NTYwNTYwNjc6c3BfYXRmOjMwMDU1OTI2MDEzMTYzMjo6MDo6&amp;url=%2FIRIS-Fragrance-Mesmerizing-Solutions-Fragrances%2Fdp%2FB09PL5W2Q5%2Fref%3Dsr_1_1_sspa%3Fcrid%3D2HQ9I0FBHPHD0%26dib%3DeyJ2IjoiMSJ9.un7wtGXwQT7rkRJC89nHEZ0v5lILPqV5ifKdZMUN9XBFuis_GNyq2Q6jeJ5dY7KzpZIMNRBY4jkhelux6sF1mVHgQu54-YCmDD7SNzdleDezK_KU3Lj4EgMmtpn5KA9lsgbwXHYCrkL566P9EOiQjRdtivP2b8e5FNozqu8g-uC60GRpWXTr5e8PPn9NJBHkiFg3_6EXk7UXecUVxlZRkCbaQ4InjyfBW9gUDbwJVUKUFe6nXEWUfDGEdtCGj17IXztCaRFiYWJzn6c5kARRDRjvPhG0UWuz7WEIdLswQeM.8q4vxjZvdXJ_s_IB-LiaZk45ITQnfxyydz8weue5sMg%26dib_tag%3Dse%26keywords%3Dgirlfriend%2Bbirthday%2Bgift%26qid%3D1756056067%26sprefix%3Dgirlfriend%2Bb%252Caps%252C254%26sr%3D8-1-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&amp;sp_cr=ZAZ"><div class="a-section aok-relative s-image-square-aspect"><img class="s-image" src="https://m.media-amazon.com/images/I/51GS6maE6UL._AC_UL320_.jpg" srcset="https://m.media-amazon.com/images/I/51GS6maE6UL._AC_UL320_.jpg 1x, https://m.media-amazon.com/images/I/51GS6maE6UL._AC_UL480_FMwebp_QL65_.jpg 1.5x, https://m.media-amazon.com/images/I/51GS6maE6UL._AC_UL640_FMwebp_QL65_.jpg 2x, https://m.media-amazon.com/images/I/51GS6maE6UL._AC_UL800_FMwebp_QL65_.jpg 2.5x, https://m.media-amazon.com/images/I/51GS6maE6UL._AC_UL960_FMwebp_QL65_.jpg 3x" alt="Sponsored Ad - IRIS Fragrance Giftset, Lavender, Sweet Floral Fragrance, Elegant, Fragrances for Fine Living, 1 Ceramic Bu..." aria-hidden="true" data-image-index="1" data-image-load="" data-image-latency="s-product-image" data-image-source-density="1"></div></a></span></div><div class="a-section a-spacing-small puis-padding-left-small puis-padding-right-small"><div data-cy="title-recipe" class="a-section a-spacing-none a-spacing-top-small s-title-instructions-style"><div class="a-row a-spacing-micro"><span class="a-declarative" data-version-id="v365hjp1me5oim22zpg0wdt6yob" data-render-id="r2tigg1ya3j48224yykx8wfskwy" data-action="a-popover" data-csa-c-func-deps="aui-da-a-popover" data-a-popover="{&quot;name&quot;:&quot;sp-info-popover-B09PL5W2Q5&quot;,&quot;position&quot;:&quot;triggerVertical&quot;,&quot;popoverLabel&quot;:&quot;View Sponsored information or leave ad feedback&quot;,&quot;closeButtonLabel&quot;:&quot;Close pop-up&quot;,&quot;closeButton&quot;:&quot;true&quot;,&quot;dataStrategy&quot;:&quot;preload&quot;}" data-csa-c-type="widget" data-csa-c-id="xw80kp-ifzwg7-vda8ia-ynbiw0"><a href="javascript:void(0)" role="button" style="text-decoration: none;" class="puis-label-popover puis-sponsored-label-text"><span class="puis-label-popover-default"><span aria-label="View Sponsored information or leave ad feedback" class="a-color-secondary">Sponsored</span></span><span class="puis-label-popover-hover"><span aria-hidden="true" class="a-color-base">Sponsored</span></span> <span class="aok-inline-block puis-sponsored-label-info-icon"></span></a></span><div class="a-popover-preload" id="a-popover-sp-info-popover-B09PL5W2Q5"><div class="puis puis-v365hjp1me5oim22zpg0wdt6yob"><span>You are seeing this ad based on the product’s relevance to your search query.</span><div class="a-row"><span class="a-declarative" data-version-id="v365hjp1me5oim22zpg0wdt6yob" data-render-id="r2tigg1ya3j48224yykx8wfskwy" data-action="s-safe-ajax-modal-trigger" data-csa-c-func-deps="aui-da-s-safe-ajax-modal-trigger" data-s-safe-ajax-modal-trigger="{&quot;header&quot;:&quot;Leave feedback&quot;,&quot;dataStrategy&quot;:&quot;ajax&quot;,&quot;ajaxUrl&quot;:&quot;/af/sp-loom/feedback-form?pl=%7B%22adPlacementMetaData%22%3A%7B%22searchTerms%22%3A%22Z2lybGZyaWVuZCBiaXJ0aGRheSBnaWZ0%22%2C%22pageType%22%3A%22Search%22%2C%22feedbackType%22%3A%22sponsoredProductsLoom%22%2C%22slotName%22%3A%22TOP%22%7D%2C%22adCreativeMetaData%22%3A%7B%22adProgramId%22%3A1024%2C%22adCreativeDetails%22%3A%5B%7B%22asin%22%3A%22B09PL5W2Q5%22%2C%22title%22%3A%22IRIS+Fragrance+Giftset%2C+Lavender%2C+Sweet+Floral+Fragrance%2C+Elegant%2C+Fragrances+for+Fine+Living%2C+1+Cer%22%2C%22priceInfo%22%3A%7B%22amount%22%3A559.0%2C%22currencyCode%22%3A%22INR%22%7D%2C%22sku%22%3A%22INFG0324LA%22%2C%22adId%22%3A%22A05053203USNYWHM9HH8B%22%2C%22campaignId%22%3A%22A05703882D81DWXCI3MVX%22%2C%22advertiserIdNS%22%3Anull%2C%22selectionSignals%22%3Anull%7D%5D%7D%7D&quot;}" data-csa-c-type="widget" data-csa-c-id="7qnsj0-h18iic-fuxmip-mf8aqe"><a class="a-link-normal s-underline-text s-underline-link-text s-link-style" href="#"><span>Let us know</span> </a> </span></div></div></div></div><a class="a-link-normal s-line-clamp-4 s-link-style a-text-normal" href="/sspa/click?ie=UTF8&amp;spc=MToyMjU4MTA4NjAyOTM3OTM0OjE3NTYwNTYwNjc6c3BfYXRmOjMwMDU1OTI2MDEzMTYzMjo6MDo6&amp;url=%2FIRIS-Fragrance-Mesmerizing-Solutions-Fragrances%2Fdp%2FB09PL5W2Q5%2Fref%3Dsr_1_1_sspa%3Fcrid%3D2HQ9I0FBHPHD0%26dib%3DeyJ2IjoiMSJ9.un7wtGXwQT7rkRJC89nHEZ0v5lILPqV5ifKdZMUN9XBFuis_GNyq2Q6jeJ5dY7KzpZIMNRBY4jkhelux6sF1mVHgQu54-YCmDD7SNzdleDezK_KU3Lj4EgMmtpn5KA9lsgbwXHYCrkL566P9EOiQjRdtivP2b8e5FNozqu8g-uC60GRpWXTr5e8PPn9NJBHkiFg3_6EXk7UXecUVxlZRkCbaQ4InjyfBW9gUDbwJVUKUFe6nXEWUfDGEdtCGj17IXztCaRFiYWJzn6c5kARRDRjvPhG0UWuz7WEIdLswQeM.8q4vxjZvdXJ_s_IB-LiaZk45ITQnfxyydz8weue5sMg%26dib_tag%3Dse%26keywords%3Dgirlfriend%2Bbirthday%2Bgift%26qid%3D1756056067%26sprefix%3Dgirlfriend%2Bb%252Caps%252C254%26sr%3D8-1-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&amp;sp_cr=ZAZ"><h2 aria-label="Sponsored Ad - IRIS Fragrance Giftset, Lavender, Sweet Floral Fragrance, Elegant, Fragrances for Fine Living, 1 Ceramic Burner, 10 ml Vaporizer Oil, 2 Tealights, 100 gm Potpourri" class="a-size-base-plus a-spacing-none a-color-base a-text-normal"><span>IRIS Fragrance Giftset, Lavender, Sweet Floral Fragrance, Elegant, Fragrances for Fine Living, 1 Ceramic Burner, 10 ml Vaporizer Oil, 2 Tealights, 100 gm Potpourri</span></h2></a> </div><div data-cy="reviews-block" class="a-section a-spacing-none a-spacing-top-micro"><div class="a-row a-size-small"><span class="a-declarative" data-version-id="v365hjp1me5oim22zpg0wdt6yob" data-render-id="r2tigg1ya3j48224yykx8wfskwy" data-action="a-popover" data-csa-c-func-deps="aui-da-a-popover" data-a-popover="{&quot;position&quot;:&quot;triggerBottom&quot;,&quot;popoverLabel&quot;:&quot;4.1 out of 5 stars, rating details&quot;,&quot;url&quot;:&quot;/review/widgets/average-customer-review/popover/ref=acr_search__popover?ie=UTF8&amp;asin=B09PL5W2Q5&amp;ref_=acr_search__popover&amp;contextId=search&quot;,&quot;closeButton&quot;:true,&quot;closeButtonLabel&quot;:&quot;&quot;}" data-csa-c-type="widget" data-csa-c-id="yxswd3-nnp52o-x7vqgv-otrwne"><a aria-label="4.1 out of 5 stars, rating details" href="javascript:void(0)" role="button" class="a-popover-trigger a-declarative"><i data-cy="reviews-ratings-slot" aria-hidden="true" class="a-icon a-icon-star-mini a-star-mini-4"><span class="a-icon-alt">4.1 out of 5 stars</span></i><i class="a-icon a-icon-popover"></i></a></span> <a aria-label="218 ratings" class="a-link-normal s-underline-text s-underline-link-text s-link-style" href="/sspa/click?ie=UTF8&amp;spc=MToyMjU4MTA4NjAyOTM3OTM0OjE3NTYwNTYwNjc6c3BfYXRmOjMwMDU1OTI2MDEzMTYzMjo6MDo6&amp;url=%2FIRIS-Fragrance-Mesmerizing-Solutions-Fragrances%2Fdp%2FB09PL5W2Q5%2Fref%3Dsr_1_1_sspa%3Fcrid%3D2HQ9I0FBHPHD0%26dib%3DeyJ2IjoiMSJ9.un7wtGXwQT7rkRJC89nHEZ0v5lILPqV5ifKdZMUN9XBFuis_GNyq2Q6jeJ5dY7KzpZIMNRBY4jkhelux6sF1mVHgQu54-YCmDD7SNzdleDezK_KU3Lj4EgMmtpn5KA9lsgbwXHYCrkL566P9EOiQjRdtivP2b8e5FNozqu8g-uC60GRpWXTr5e8PPn9NJBHkiFg3_6EXk7UXecUVxlZRkCbaQ4InjyfBW9gUDbwJVUKUFe6nXEWUfDGEdtCGj17IXztCaRFiYWJzn6c5kARRDRjvPhG0UWuz7WEIdLswQeM.8q4vxjZvdXJ_s_IB-LiaZk45ITQnfxyydz8weue5sMg%26dib_tag%3Dse%26keywords%3Dgirlfriend%2Bbirthday%2Bgift%26qid%3D1756056067%26sprefix%3Dgirlfriend%2Bb%252Caps%252C254%26sr%3D8-1-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&amp;sp_cr=ZAZ#customerReviews"><span aria-hidden="true" class="a-size-base s-underline-text">218</span> </a> </div><div class="a-row a-size-base"><span class="a-size-base a-color-secondary">100+ bought in past month</span></div></div><div data-cy="price-recipe" class="a-section a-spacing-none a-spacing-top-small s-price-instructions-style"><div class="a-row"><a class="a-link-normal" href="/deals"><span id="DEAL_B09PL5W2Q5" class="a-badge" data-a-badge-type="deal"><span id="DEAL_B09PL5W2Q5-label" class="a-badge-label" data-a-badge-color="sx-red-mvt"><span class="a-badge-label-inner a-text-ellipsis"><span class="a-badge-text" data-a-badge-color="sx-cloud">Limited time deal</span></span></span></span></a></div><div class="a-row a-size-base a-color-base"><div class="a-row"><span id="price-link" class="aok-offscreen">Price, product page</span><a aria-describedby="price-link" class="a-link-normal s-no-hover s-underline-text s-underline-link-text s-link-style a-text-normal" href="/sspa/click?ie=UTF8&amp;spc=MToyMjU4MTA4NjAyOTM3OTM0OjE3NTYwNTYwNjc6c3BfYXRmOjMwMDU1OTI2MDEzMTYzMjo6MDo6&amp;url=%2FIRIS-Fragrance-Mesmerizing-Solutions-Fragrances%2Fdp%2FB09PL5W2Q5%2Fref%3Dsr_1_1_sspa%3Fcrid%3D2HQ9I0FBHPHD0%26dib%3DeyJ2IjoiMSJ9.un7wtGXwQT7rkRJC89nHEZ0v5lILPqV5ifKdZMUN9XBFuis_GNyq2Q6jeJ5dY7KzpZIMNRBY4jkhelux6sF1mVHgQu54-YCmDD7SNzdleDezK_KU3Lj4EgMmtpn5KA9lsgbwXHYCrkL566P9EOiQjRdtivP2b8e5FNozqu8g-uC60GRpWXTr5e8PPn9NJBHkiFg3_6EXk7UXecUVxlZRkCbaQ4InjyfBW9gUDbwJVUKUFe6nXEWUfDGEdtCGj17IXztCaRFiYWJzn6c5kARRDRjvPhG0UWuz7WEIdLswQeM.8q4vxjZvdXJ_s_IB-LiaZk45ITQnfxyydz8weue5sMg%26dib_tag%3Dse%26keywords%3Dgirlfriend%2Bbirthday%2Bgift%26qid%3D1756056067%26sprefix%3Dgirlfriend%2Bb%252Caps%252C254%26sr%3D8-1-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&amp;sp_cr=ZAZ"><span class="a-price" data-a-size="xl" data-a-color="base"><span class="a-offscreen">₹559</span><span aria-hidden="true"><span class="a-price-symbol">₹</span><span class="a-price-whole">559</span></span></span> <span class="a-offscreen">M.R.P: ₹625</span><div aria-hidden="M.R.P: ₹625" class="a-section aok-inline-block"><span class="a-size-base a-color-secondary">M.R.P: </span><span class="a-price a-text-price" data-a-size="b" data-a-strike="true" data-a-color="secondary"><span class="a-offscreen">₹625</span><span aria-hidden="true">₹625</span></span></div></a> <span class="a-letter-space"></span><span>(11% off)</span></div><div class="a-row"></div></div><div class="a-row a-size-base a-color-secondary"><span data-component-type="s-coupon-component" class="rush-component" data-component-props="{&quot;asin&quot;:&quot;B09PL5W2Q5&quot;}" data-version-id="v365hjp1me5oim22zpg0wdt6yob" data-render-id="r2tigg1ya3j48224yykx8wfskwy" data-component-id="82"><span class="s-coupon-clipped aok-hidden"><span class="a-color-base">3% off coupon applied</span></span><span class="s-coupon-unclipped"><span class="a-size-base s-highlighted-text-padding s-coupon-highlight-color aok-inline-block">Save 3%</span> <span class="a-color-base"> with coupon</span></span></span> </div></div><div data-cy="delivery-recipe" class="a-section a-spacing-none a-spacing-top-micro"><div class="a-row a-size-base a-color-secondary s-align-children-center"><div data-cy="delivery-block" class="a-section a-spacing-none a-padding-none udm-delivery-block"><div class="a-row a-color-base udm-badge-block"><div class="a-column a-span12"></div></div><div class="a-row a-color-base udm-primary-delivery-message"><div class="a-column a-span12">FREE delivery <span id="WVCRIAFWG" class="a-text-bold">Thu, 28 Aug</span></div></div><div class="a-row a-color-base udm-secondary-delivery-message"><div class="a-column a-span12">Or fastest delivery <span id="WVCRIAFWG" class="a-text-bold">Tomorrow, 25 Aug</span></div></div><div class="a-row a-color-base udm-legal-and-regulatory-message"><div class="a-column a-span12"></div></div></div></div></div><div class="a-section a-spacing-none a-spacing-top-mini"><div class="a-row"><div class="puis-atcb-container" data-cy="add-to-cart" data-atcb-uid="atcb-B09PL5W2Q5-1" data-atcb-props="{&quot;cartType&quot;:&quot;DEFAULT&quot;,&quot;csrfToken&quot;:&quot;1@g/R5vAbXAxJnOttbp+b8E6B/WBE7YVT5Gj66fN0hb9E6AAAAAQAAAABoq0oDcmF3AAAAAGfA1H5nd8xGEcC3127HUQ==@ML8U5V&quot;,&quot;sessionId&quot;:&quot;258-5628774-6896734&quot;,&quot;locale&quot;:&quot;en-IN&quot;}"><div class="addToCartShoppingPortalCSRFToken aok-hidden"><!-- sp:csrf --><meta name="anti-csrftoken-a2z" content="hBCnWffo/4l6VJatyr9rHRjb7LX6uigq+rQj5oz9NBDPAAAAAGirSgM3ZDJiMzdmYy1kZjAzLTQ2ZmQtOTE4My0wOWJmNzFiMDU2ZGE="><!-- sp:end-csrf --></div><div class="a-section puis-atcb-add-container aok-inline-block"><div class="a-section atc-faceout-container"><form method="post" action="/cart/add-to-cart?ref=sr_atc_rt_add_1_sspa&amp;sr=8-1&amp;qid=1756056067&amp;discoveredAsins.0=B09PL5W2Q5" class="a-spacing-none"><!-- sp:csrf --><input type="hidden" name="anti-csrftoken-a2z" value="hBCnWffo/4l6VJatyr9rHRjb7LX6uigq+rQj5oz9NBDPAAAAAGirSgM3ZDJiMzdmYy1kZjAzLTQ2ZmQtOTE4My0wOWJmNzFiMDU2ZGE="><!-- sp:end-csrf --><input type="hidden" name="clientName" value="EUIC_AddToCart_Search"><input type="hidden" name="items[0.base][asin]" value="B09PL5W2Q5"><input type="hidden" name="items[0.base][offerListingId]" value="73P1PeeTu2egPi2%2FBuaxPq3n4taaFgA9Quz6%2FXpUMvkm9ZhlvsgrADYlJIxUH5tDFcX0s6au1ldcYyauJGtTgS7VbsZN%2BjSzhycq1I6auD8TObDOZE8Hrls3wt87mCD%2Bz9WLC2ySSHT1SIPicvjvBcYX%2B%2BrzuFFC3ZhW94U%2FiM6kf%2BWJD%2F53zVCsPgVoHBcl"><input type="hidden" name="items[0.base][quantity]" value="1"><div class="a-section ax-replace a-spacing-none"><div class="ax-atc celwidget atc-btn-container" data-csa-c-type="item" data-csa-c-content-id="ax-atc-EUIC_AddToCart_Search-content" data-csa-c-slot-id="ax-atc-EUIC_AddToCart_Search" data-csa-c-device-type="DESKTOP" data-csa-c-device-env="WEB" data-csa-c-device-os="UNRECOGNIZED" data-csa-c-item-type="asin" data-csa-c-item-id="B09PL5W2Q5" data-csa-c-pos="1" id="ax-atc-EUIC_AddToCart_Search" data-csa-c-id="p5db9u-5fmgky-yyr7o1-pnk1nn" data-cel-widget="ax-atc-EUIC_AddToCart_Search"><span class="a-declarative" data-version-id="v365hjp1me5oim22zpg0wdt6yob" data-render-id="r2tigg1ya3j48224yykx8wfskwy" data-action="puis-atcb-add-action-retail" data-csa-c-func-deps="aui-da-puis-atcb-add-action-retail" data-puis-atcb-add-action-retail="{&quot;clientName&quot;:&quot;EUIC_AddToCart_Search&quot;,&quot;messageSuccess&quot;:&quot;Item Added&quot;,&quot;sponsoredLoggingUrl&quot;:&quot;https://www.amazon.in/sspa/click?ie=UTF8&amp;action=clickAddToCart&amp;spc=MToyMjU4MTA4NjAyOTM3OTM0OjE3NTYwNTYwNjc6c3BfYXRmOjMwMDU1OTI2MDEzMTYzMjo6MDo6&amp;sp_cr=ZAZ&quot;,&quot;spAttributionURL&quot;:&quot;https://www.amazon.in/sspa/click?ie=UTF8&amp;action=clickAddToCart&amp;spc=MToyMjU4MTA4NjAyOTM3OTM0OjE3NTYwNTYwNjc6c3BfYXRmOjMwMDU1OTI2MDEzMTYzMjo6MDo6&amp;sp_cr=ZAZ&quot;,&quot;neoAtcUrl&quot;:&quot;/cart/add-to-cart?ref=sr_atc_rt_add_1_sspa&amp;sr=8-1&amp;qid=1756056067&amp;discoveredAsins.0=B09PL5W2Q5&quot;,&quot;messageError&quot;:&quot;Failed to add item&quot;,&quot;additionalParameters&quot;:{},&quot;asin&quot;:&quot;B09PL5W2Q5&quot;,&quot;spAttributionMethod&quot;:&quot;POST&quot;,&quot;url&quot;:&quot;https://data.amazon.in/api/marketplaces/A21TJRUUN4KGV/cart/carts/retail/items?ref=sr_atc_rt_add_1_sspa&amp;sr=8-1&amp;qid=1756056067&amp;discoveredAsins.0=B09PL5W2Q5&quot;,&quot;offerListingId&quot;:&quot;73P1PeeTu2egPi2%2FBuaxPq3n4taaFgA9Quz6%2FXpUMvkm9ZhlvsgrADYlJIxUH5tDFcX0s6au1ldcYyauJGtTgS7VbsZN%2BjSzhycq1I6auD8TObDOZE8Hrls3wt87mCD%2Bz9WLC2ySSHT1SIPicvjvBcYX%2B%2BrzuFFC3ZhW94U%2FiM6kf%2BWJD%2F53zVCsPgVoHBcl&quot;}" data-csa-c-type="widget" data-csa-c-id="a9l6af-kefel1-ivq180-h3tffk"><div data-csa-c-type="action" data-csa-c-content-id="s-search-add-to-cart-action" data-csa-c-device-type="DESKTOP" data-csa-c-device-env="WEB" data-csa-c-device-os="UNRECOGNIZED" data-csa-c-action-name="addToCart" data-csa-c-item-type="asin" data-csa-c-item-id="B09PL5W2Q5" data-csa-c-id="m0if83-lw032f-1r667k-q6l99r"><span class="a-button a-button-primary a-button-icon puis-atcb-button" id="a-autoid-1"><span class="a-button-inner"><i class="a-icon a-icon-cart"></i><button name="submit.addToCart" aria-label="Add to cart" class="a-button-text" type="button" id="a-autoid-1-announce">Add to cart</button></span></span></div></span></div></div></form></div></div><div class="a-section puis-atcb-error-container aok-hidden"><div class="a-box a-alert-inline a-alert-inline-error" role="alert"><div class="a-box-inner a-alert-container"><i class="a-icon a-icon-alert" aria-hidden="true"></i><div class="a-alert-content"><span class="a-size-mini puis-atcb-error-message"></span></div></div></div></div><div class="a-section puis-atcb-extra-container"></div></div></div></div></div></div></div></span>
+</div>
+
+</div>
+</div></div></div>
+
+
+2) To fetch details of all the product
+// Assuming 'element' is a single product card (like the one you pasted)
+function extractProductDetails(element) {
+    const title = element.querySelector('h2 span')?.textContent.trim() || "Title not found";
+
+    const price = element.querySelector('.a-price .a-offscreen')?.textContent.trim() || "Price not found";
+
+    const rating = element.querySelector('.a-icon-star-mini span.a-icon-alt')?.textContent.trim() || "Rating not found";
+
+    const reviewCount = element.querySelector('.a-size-base.s-underline-text')?.textContent.trim() || "Review count not found";
+
+    return { title, price, rating, reviewCount };
+}
+
+const productCards = document.querySelectorAll('[data-component-type="s-search-result"]');
+const products = [];
+
+productCards.forEach(card => {
+    products.push(extractProductDetails(card));
+});
+
+console.log(products);
+
+
+
+
+const firstProduct = document.querySelector('[data-component-type="s-search-result"]');
+const addToCartButton = firstProduct.querySelector('[data-cy="add-to-cart"] input[type="submit"]');
+addToCartButton.click();
+
+
+
+
+***** working ******
+1) for single product (specific product) - add to cart
+document.querySelector('input#add-to-cart-button, span#submit.add-to-cart-button input, input[name="submit.add-to-cart"]').click();
+
+
+2) title and price:
+const products = document.querySelectorAll('[data-component-type="s-search-result"]');
+products.forEach((product) => {
+    const title = product.querySelector('h2 span')?.innerText.trim() || "No title found";
+
+    // Amazon splits price into whole and fraction parts
+    const priceWhole = product.querySelector('.a-price-whole')?.innerText.trim() || "";
+    const priceFraction = product.querySelector('.a-price-fraction')?.innerText.trim() || "";
+
+    const price = priceWhole ? priceWhole + (priceFraction ? '.' + priceFraction : '') : "Price not found";
+
+    console.log("Title:", title);
+    console.log("Price:", price);
+});
+
+
+3) open product in new tab and add to cart
+// Find the first product on the search results page
+const firstProduct = document.querySelector('[data-component-type="s-search-result"]');
+
+// Check if we found a product
+if (!firstProduct) {
+  console.log("No product found on this page.");
+} else {
+  // Find the link to the product detail page
+  const productLink = firstProduct.querySelector('a.a-link-normal.s-no-outline');
+  
+  if (!productLink) {
+    console.log("No product link found.");
+  } else {
+    // Open product page in a new tab to manually click 'Add to Cart'
+    const productURL = productLink.href;
+    console.log("Opening first product page:", productURL);
+    window.open(productURL, "_blank");
+  }
+}
+
+const addToCartBtn = document.getElementById('add-to-cart-button');
+if (addToCartBtn) {
+  addToCartBtn.click();
+  console.log("Clicked Add to Cart!");
+} else {
+  console.log("No Add to Cart button found.");
+}
+
+
+4) add to cart on search page result
+// Select all product result blocks
+const results = document.querySelectorAll('[data-component-type="s-search-result"]');
+
+// Choose the index of the product you want (0 = first, 1 = second, etc.)
+const productIndex = 1; // Change to whichever product you want
+const product = results[productIndex];
+
+if (!product) {
+  console.log("Product not found at this index.");
+} else {
+  // Find the Add to Cart form inside this product
+  const addToCartForm = product.querySelector('form[action*="/cart/add-to-cart"]');
+  
+  if (addToCartForm) {
+    // Submit the form programmatically
+    addToCartForm.submit();
+    console.log("✅ Product added to cart!");
+  } else {
+    console.log("No Add to Cart form found for this product.");
+  }
+}
+
+
+
+5) add to cart working for search result and specific product
+function addToCart(index = 0) {
+  // 1️⃣ Try search result page
+  const results = document.querySelectorAll('[data-component-type="s-search-result"]');
+  if (results.length > 0) {
+    const product = results[index];
+    if (!product) return console.log("Product not found at this index.");
+
+    const addToCartForm = product.querySelector('form[action*="/cart/add-to-cart"]');
+    if (addToCartForm) {
+      addToCartForm.submit();
+      console.log("✅ Product added to cart from search results!");
+      return;
+    }
+    console.log("No Add to Cart form found in search result.");
+    return;
+  }
+
+  // 2️⃣ Try product page
+  const addToCartButton = document.querySelector(
+    'input#add-to-cart-button, span#submit.add-to-cart-button input, input[name="submit.add-to-cart"]'
+  );
+  if (addToCartButton) {
+    addToCartButton.click();
+    console.log("✅ Product added to cart from product page!");
+  } else {
+    console.log("Add to Cart button not found on this page.");
+  }
+}
+
+// Example usage:
+// For search results page, pick second product:
+addToCart(1);
+
+// For product page:
+addToCart();
+
+
+
+6) add to cart with given input
+// 1️⃣ Ask user for product name
+const searchInput = prompt("Enter the product name you want to add to cart:");
+
+// 2️⃣ Get all products on search results page
+const products = document.querySelectorAll('[data-component-type="s-search-result"]');
+
+let found = false;
+
+products.forEach((product) => {
+    const title = product.querySelector('h2 span')?.innerText.trim() || "";
+    
+    // Case-insensitive match
+    if (title.toLowerCase().includes(searchInput.toLowerCase())) {
+        // Try to find Add to Cart form
+        const addToCartForm = product.querySelector('form[action*="/cart/add-to-cart"]');
+        if (addToCartForm) {
+            addToCartForm.submit();
+            console.log(`✅ Product "${title}" added to cart!`);
+            found = true;
+        } else {
+            console.log(`❌ No Add to Cart form found for "${title}".`);
+        }
+    }
+});
+
+if (!found) {
+    console.log("No matching product found for your input.");
+}
+
+
+7) add to cart with given input and confirmation before adding
+// Ask user for product name
+const searchInput = prompt("Enter the product name you want to add to cart:");
+
+// Get all products on the search results page
+const products = document.querySelectorAll('[data-component-type="s-search-result"]');
+
+let found = false;
+
+for (let product of products) {
+    const title = product.querySelector('h2 span')?.innerText.trim() || "";
+    
+    // Case-insensitive match
+    if (title.toLowerCase().includes(searchInput.toLowerCase())) {
+        // Get price
+        const priceWhole = product.querySelector('.a-price-whole')?.innerText.trim() || "";
+        const priceFraction = product.querySelector('.a-price-fraction')?.innerText.trim() || "";
+        const price = priceWhole ? priceWhole + (priceFraction ? '.' + priceFraction : '') : "Price not found";
+
+        // Confirmation popup
+        const confirmAdd = confirm(`Product found:\n\nTitle: ${title}\nPrice: ₹${price}\n\nDo you want to add this to cart?`);
+        
+        if (confirmAdd) {
+            const addToCartForm = product.querySelector('form[action*="/cart/add-to-cart"]');
+            if (addToCartForm) {
+                addToCartForm.submit();
+                console.log(`✅ Product "${title}" added to cart!`);
+            } else {
+                console.log(`❌ No Add to Cart form found for "${title}".`);
+            }
+            found = true;
+            break; // Stop after first added product
+        }
+        // If "No", continue searching for the next matching product
+    }
+}
+
+if (!found) {
+    console.log("No matching product was added to the cart.");
+}
+
+
+
+8) add to cart (product in craousel : after add to cart is done the in recomendation)
+// Get all carousel product cards
+const cards = document.querySelectorAll('.a-carousel-card');
+
+const products = Array.from(cards).map(card => {
+  const form = card.querySelector('form[action*="add-to-cart"]');
+  const asin = form?.querySelector('input[name="items[0.base][asin]"]')?.value;
+  const offerListingId = form?.querySelector('input[name="items[0.base][offerListingId]"]')?.value;
+  const title = card.querySelector('.mace-carousel-product-title a')?.title;
+  const price = card.querySelector('.a-price .a-offscreen')?.innerText;
+
+  return {
+    asin,
+    offerListingId,
+    title,
+    price,
+    addToCart: () => form?.querySelector('input[name="submit.addToCart"]').click()
+  };
+});
+
+// Example usage:
+console.log(products);            // shows all recommended products
+products[0].addToCart();          // clicks "Add to Cart" for the 1st card
+
+
+9) add to cart for crauousel product : come after add to cart is done other product with confirmation
+// Ask user for product name
+const searchInput = prompt("Enter the product name you want to add to cart:");
+
+// Get all products in the recommendation carousel
+const cards = document.querySelectorAll('.a-carousel-card');
+
+let found = false;
+
+for (let card of cards) {
+    const title = card.querySelector('.mace-carousel-product-title a')?.title?.trim() || "";
+    
+    // Case-insensitive match
+    if (title.toLowerCase().includes(searchInput.toLowerCase())) {
+        // Get price
+        const price = card.querySelector('.a-price .a-offscreen')?.innerText.trim() || "Price not found";
+
+        // Confirmation popup
+        const confirmAdd = confirm(`Product found:\n\nTitle: ${title}\nPrice: ${price}\n\nDo you want to add this to cart?`);
+        
+        if (confirmAdd) {
+            const addToCartForm = card.querySelector('form[action*="/cart/add-to-cart"]');
+            if (addToCartForm) {
+                addToCartForm.submit();
+                console.log(`✅ Product "${title}" added to cart!`);
+            } else {
+                console.log(`❌ No Add to Cart form found for "${title}".`);
+            }
+            found = true;
+            break; // Stop after first added product
+        }
+        // If "No", continue searching for the next matching product
+    }
+}
+
+if (!found) {
+    console.log("No matching product was added to the cart.");
+}
+
+10) add to cart with confirmation with image : crausel after add to cart
+// Ask user for product name
+const searchInput = prompt("Enter the product name you want to add to cart:");
+
+// Get all products in all carousels
+const cards = document.querySelectorAll('.a-carousel-card');
+
+// Create reusable modal
+let modal = document.createElement("div");
+modal.style.position = "fixed";
+modal.style.top = "0";
+modal.style.left = "0";
+modal.style.width = "100%";
+modal.style.height = "100%";
+modal.style.backgroundColor = "rgba(0,0,0,0.5)";
+modal.style.display = "none";
+modal.style.justifyContent = "center";
+modal.style.alignItems = "center";
+modal.style.zIndex = "9999";
+document.body.appendChild(modal);
+
+let modalContent = document.createElement("div");
+modalContent.style.background = "#fff";
+modalContent.style.padding = "20px";
+modalContent.style.borderRadius = "10px";
+modalContent.style.textAlign = "center";
+modalContent.style.maxWidth = "350px";
+modalContent.style.fontFamily = "sans-serif";
+modal.appendChild(modalContent);
+
+function showModal(title, price, imgSrc, onConfirm, onCancel) {
+    modalContent.innerHTML = `
+        <h3>Confirm Add to Cart</h3>
+        <p><b>Title:</b> ${title}</p>
+        <p><b>Price:</b> ${price}</p>
+        <img src="${imgSrc}" style="max-width:200px; display:block; margin:10px auto;" />
+        <button id="yesBtn">✅ Yes, Add</button>
+        <button id="noBtn" style="margin-left:10px;">❌ No</button>
+    `;
+
+    modal.style.display = "flex";
+
+    document.getElementById("yesBtn").onclick = () => {
+        modal.style.display = "none";
+        onConfirm();
+    };
+    document.getElementById("noBtn").onclick = () => {
+        modal.style.display = "none";
+        onCancel();
+    };
+}
+
+function processCards(index = 0) {
+    if (index >= cards.length) {
+        console.log("No matching product was added to the cart.");
+        return;
+    }
+
+    const card = cards[index];
+    const title = card.querySelector('.mace-carousel-product-title a')?.title?.trim() || "";
+
+    if (title.toLowerCase().includes(searchInput.toLowerCase())) {
+        const price = card.querySelector('.a-price .a-offscreen')?.innerText.trim() || "Price not found";
+        const imgSrc = card.querySelector('img')?.src || "";
+
+        showModal(
+            title,
+            price,
+            imgSrc,
+            () => { // YES
+                const addToCartForm = card.querySelector('form[action*="/cart/add-to-cart"]');
+                if (addToCartForm) {
+                    addToCartForm.submit();
+                    console.log(`✅ Product "${title}" added to cart!`);
+                } else {
+                    console.log(`❌ No Add to Cart form found for "${title}".`);
+                }
+            },
+            () => { // NO → continue to next
+                processCards(index + 1);
+            }
+        );
+    } else {
+        processCards(index + 1); // skip and continue
+    }
+}
+
+// start processing
+processCards();
+
+11) add to cart (search result) : with image confirmation
+// Ask user for product name
+const searchInput = prompt("Enter the product name you want to add to cart:");
+
+// Get all search result products
+const products = document.querySelectorAll('[data-component-type="s-search-result"]');
+
+// Create reusable modal
+let modal = document.createElement("div");
+modal.style.position = "fixed";
+modal.style.top = "0";
+modal.style.left = "0";
+modal.style.width = "100%";
+modal.style.height = "100%";
+modal.style.backgroundColor = "rgba(0,0,0,0.5)";
+modal.style.display = "none";
+modal.style.justifyContent = "center";
+modal.style.alignItems = "center";
+modal.style.zIndex = "9999";
+document.body.appendChild(modal);
+
+let modalContent = document.createElement("div");
+modalContent.style.background = "#fff";
+modalContent.style.padding = "20px";
+modalContent.style.borderRadius = "10px";
+modalContent.style.textAlign = "center";
+modalContent.style.maxWidth = "350px";
+modalContent.style.fontFamily = "sans-serif";
+modal.appendChild(modalContent);
+
+function showModal(title, price, imgSrc, onConfirm, onCancel) {
+    modalContent.innerHTML = `
+        <h3>Confirm Add to Cart</h3>
+        <p><b>Title:</b> ${title}</p>
+        <p><b>Price:</b> ${price}</p>
+        ${imgSrc ? `<img src="${imgSrc}" style="max-width:200px; display:block; margin:10px auto;" />` : ""}
+        <button id="yesBtn">✅ Yes, Add</button>
+        <button id="noBtn" style="margin-left:10px;">❌ No</button>
+    `;
+
+    modal.style.display = "flex";
+
+    document.getElementById("yesBtn").onclick = () => {
+        modal.style.display = "none";
+        onConfirm();
+    };
+    document.getElementById("noBtn").onclick = () => {
+        modal.style.display = "none";
+        onCancel();
+    };
+}
+
+function processProducts(index = 0) {
+    if (index >= products.length) {
+        console.log("No matching product was added to the cart.");
+        return;
+    }
+
+    const product = products[index];
+    const title = product.querySelector('h2 span')?.innerText.trim() || "";
+
+    if (title.toLowerCase().includes(searchInput.toLowerCase())) {
+        const priceWhole = product.querySelector('.a-price-whole')?.innerText.trim() || "";
+        const priceFraction = product.querySelector('.a-price-fraction')?.innerText.trim() || "";
+        const price = priceWhole ? priceWhole + (priceFraction ? '.' + priceFraction : '') : "Price not found";
+
+        // ✅ Extract proper product image
+        const imgEl = product.querySelector('[data-component-type="s-product-image"] img.s-image');
+        let imgSrc = "";
+        if (imgEl) {
+            let srcset = imgEl.getAttribute('srcset');
+            if (srcset) {
+                let urls = srcset.split(",").map(s => s.trim().split(" ")[0]);
+                urls = urls.filter(u => !u.includes("grey-pixel") && !u.endsWith(".svg"));
+                if (urls.length > 0) imgSrc = urls[urls.length - 1];
+            }
+            if (!imgSrc) imgSrc = imgEl.getAttribute("src") || "";
+        }
+
+        showModal(
+            title,
+            price,
+            imgSrc,
+            () => { // ✅ YES → add to cart
+                const addToCartForm = product.querySelector('form[action*="/cart/add-to-cart"]');
+                if (addToCartForm) {
+                    addToCartForm.submit();
+                    console.log(`✅ Product "${title}" added to cart!`);
+                } else {
+                    console.log(`❌ No Add to Cart form found for "${title}".`);
+                }
+            },
+            () => { // ❌ NO → show next
+                processProducts(index + 1);
+            }
+        );
+    } else {
+        processProducts(index + 1); // skip and continue
+    }
+}
+
+// start processing
+processProducts();
+
+
